@@ -1,0 +1,53 @@
+@import "tailwindcss";
+
+@theme {
+  --color-vccp-gold: #C9A84C;
+  --color-vccp-dark: #1A1A2E;
+  --color-vccp-darker: #0F0F1A;
+  --color-vccp-accent: #E8C96D;
+  --color-vccp-red: #C0392B;
+  --color-vccp-green: #27AE60;
+  --font-serif: 'Georgia', serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', system-ui, sans-serif;
+  background-color: #0F0F1A;
+  color: #F5F5F0;
+}
+
+.font-serif {
+  font-family: 'Georgia', serif;
+}
+
+.countdown-digit {
+  font-family: 'Courier New', monospace;
+  font-weight: bold;
+}
+
+.auction-pulse {
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.6; }
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #C9A84C 0%, #E8C96D 50%, #C9A84C 100%);
+}
+
+.dark-card {
+  background: linear-gradient(135deg, #1E1E35 0%, #252540 100%);
+  border: 1px solid #C9A84C33;
+}
+
+.hero-bg {
+  background: linear-gradient(135deg, #0F0F1A 0%, #1A1A2E 50%, #0F0F1A 100%);
+}
